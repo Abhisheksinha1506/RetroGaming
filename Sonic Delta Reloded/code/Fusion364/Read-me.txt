@@ -1,0 +1,57 @@
+ Contents:
+  -Improvments over original: 
+  -Running the game:
+;-------------------------------------------------------------------------------
+Improvments over original:
+ Angel Island:
+  -Fixed HUD colours;
+  -Fixed music resume in "ACT 1" using "ACT 2" theme in some conditions.
+ Hydrocity:
+  -Fixed Mini Boss resume music after a drown timer.
+ Carnival Night:
+  -Fixed wheels not working;
+  -Fixed teleport not working for Knuckles if he come from upper route.
+ Marble Garden:
+  -Fixed Knuckles boss using wrong music.
+ Icecap:
+  -Fixed walking on air when one player is standing in an ice cube and other break it;
+ Lava Reef:
+  -Fixed platform colours;
+  -Fixed last frame of boss not showing the defeat animation.
+ Sky Sanctuary:
+  -Fixed Egg Wrecker boss using wrong colours to chain links;
+  -Replaced ACT 1 to ZONE in score tally. 
+ General:
+  -Fixed Knuckles seeing Robotnik in some conditions;
+  -Fixed knuckles shoes colours in cutscenes;
+  -Fixed Knuckles shift when waiting and looking up;
+  -Fixed Knuckles unable to jump off underwater objects;
+  -Fixed Super/Hyper Sonic balancing head alignment;
+  -Fixed grayscale icons in competition selection using wrong shades of gray;
+  -Fixed camera X wrap, allowing level skip in some conditions;
+  -Fixed camera Y scroll, if you duck and jump;
+  -Fixed 45 degree to 0 degree collision not working;
+  -Fixed Slot Machine Bonus Stage VRAM corruption (Random pixels on HUD).
+;-------------------------------------------------------------------------------
+Running the game:
+ -The game require a Genesis / Mega Drive emulated or real to be played.
+ -To run on real hardware you need a custom cartridge (schematic is provided in the official hack page) or 
+a flash cart that has full SEGA mapper support (more info about these devices bellow).
+ -To run on an emulated platform, the emulator need to have fully SEGA mapper support.
+
+Real hardware and flash cart users:
+
+ Everdrive MD and clones:
+  -These devices supports the game partially, the save function does not work on these.
+
+ Mega Everdrive V1:
+  -This devices supports the game in its entirety, but the support is not enabled by default.
+  A simple update solve this issue, but developer no longer offers support. Alternativelly
+you can use an unofficial update that are provided (copy the folder MEGA to root of your device).
+
+ Mega Everdrive X3, X5, X7, Pro and Mega SD:
+  -Supported, but old releases require update, that are provided by developers.
+
+ SEGA Genesis with Redkid processor and SD Card Interface:
+  -These devices supports the game in its entirety, but for save function to work, like other 
+games that has save funcion, require an use of a custom OS Neto MD-DOS 1.11 or higher. 

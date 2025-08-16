@@ -1,0 +1,7 @@
+Orignial game by SEGA
+Bootleg by Hummer Team/Somari Team
+Patch by Terwilf
+Code for exe, bat and vbs by me/Violet
+Exe made with Vbs2Exe
+Game box art by me, and pixel art from Sonic the Hedgehog improvement hack volume 2
+Emulator used is Mesen
