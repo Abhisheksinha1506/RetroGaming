@@ -1,6 +1,9 @@
 # RetroGaming Collection
 A curated collection of classic retro game compilations featuring emulated titles with modern launcher interfaces.
 
+
+![RetroGaming Architecture](docs/architecture.svg)
+
 ## 🎮 Collection Overview
 
 This repository contains three distinct retro gaming projects, each designed to preserve and enhance classic gaming experiences through modern emulation technology:
