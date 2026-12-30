@@ -1,7 +1,7 @@
-# RetroGaming Collection
+# Retro Game Compilations
 A curated collection of classic retro game compilations featuring emulated titles with modern launcher interfaces.
 
-![RetroGaming Architecture](docs/architecture.svg)
+![retro-game-compilations Architecture](docs/architecture.svg)
 
 <details>
 <summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
